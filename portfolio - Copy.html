@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hussain Presswala | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #0a0a0a;
+            color: #f5f5f5;
+            scroll-behavior: smooth;
+        }
+        ::selection {
+            background: #3b82f6;
+            color: white;
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #3b82f6;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .section-divider {
+            border: none;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.5), transparent);
+            margin: 4rem 0;
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.2);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-black bg-opacity-90 backdrop-blur-sm z-50 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-xl font-bold text-blue-400">HUSSAIN PRESSWALA</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="#home" class="nav-link text-gray-300 hover:text-white px-3 py-2 text-sm font-medium">Home</a>
+                        <a href="#profile" class="nav-link text-gray-300 hover:text-white px-3 py-2 text-sm font-medium">Profile</a>
+                        <a href="#experience" class="nav-link text-gray-300 hover:text-white px-3 py-2 text-sm font-medium">Experience</a>
+                        <a href="#qualification" class="nav-link text-gray-300 hover:text-white px-3 py-2 text-sm font-medium">Qualification</a>
+                        <a href="#skills" class="nav-link text-gray-300 hover:text-white px-3 py-2 text-sm font-medium">Skills</a>
+                        <a href="#contact" class="nav-link text-gray-300 hover:text-white px-3 py-2 text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-900">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Home</a>
+                <a href="#profile" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Profile</a>
+                <a href="#experience" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Experience</a>
+                <a href="#qualification" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Qualification</a>
+                <a href="#skills" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Skills</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right" data-aos-duration="800">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                    Hi! Let's dive into the <span class="text-blue-400">numbers</span>, stories, and insights that define my work.
+                </h1>
+                <p class="text-lg text-gray-400 mb-8">
+                    CA Finalist with expertise in Internal Audit, Risk, and Compliance. Passionate about financial analysis and process optimization.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-medium transition duration-300 transform hover:scale-105">
+                        Contact Me
+                    </a>
+                    <a href="#profile" class="border border-blue-400 text-blue-400 hover:bg-blue-400 hover:text-white px-6 py-3 rounded-md font-medium transition duration-300 transform hover:scale-105">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+            <div data-aos="fade-left" data-aos-duration="800" class="flex justify-center">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-blue-400 shadow-xl">
+                    <img src="1.jpeg" alt="Profile Photo" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-blue-400 opacity-10"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4">Profile</h2>
+            <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+        </div>
+        <div data-aos="fade-up" class="bg-gray-900 rounded-xl p-8 shadow-lg max-w-4xl mx-auto">
+            <p class="text-lg leading-relaxed text-gray-300">
+                Driven CA Finalist with practical experience in Internal Audit, Risk, and Compliance, seeking an Industrial Training opportunity. Skilled in identifying control gaps, streamlining processes, and ensuring regulatory compliance. Passionate about using financial expertise, strong analytical skills, and teamwork to enhance governance systems and deliver meaningful audit results.
+            </p>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4">Experience</h2>
+            <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+        </div>
+        
+        <div class="space-y-12">
+            <!-- Experience 1 -->
+            <div data-aos="fade-up" class="bg-gray-900 rounded-xl p-8 shadow-lg card-hover">
+                <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-6">
+                    <h3 class="text-2xl font-bold text-blue-400">Article Assistant</h3>
+                    <span class="text-gray-400 mt-2 md:mt-0">March 2025 – Present</span>
+                </div>
+                <h4 class="text-xl font-semibold mb-4">Protiviti Global India (Risk Consulting & Internal Audit) | Mumbai</h4>
+                <ul class="space-y-4 text-gray-300">
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Led internal audit of Cipla Ltd. vendor management & expense processes, identifying cost-saving opportunities and ensuring 100% compliance with procurement policies.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Verified statutory compliance of a manufacturing client (turnover > ₹500 Cr), closing all regulatory observations and preventing penalties.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Supported reporting for Nuvoco Ltd. inventory verification pan-India, ensuring alignment with guidelines and reducing depot/CFA discrepancies.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Executed inventory audit for Rubycon, uncovering stock variances, leading to tighter controls and updated SOPs.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Conducted advanced data analytics for IFC assessments in line with ICAI guidance.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Designed Excel dashboards to visualize control gaps & remediation, reducing reporting time.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Collaborated with cross-functional teams to remediate high-risk gaps, strengthening internal controls.</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Experience 2 -->
+            <div data-aos="fade-up" class="bg-gray-900 rounded-xl p-8 shadow-lg card-hover">
+                <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-6">
+                    <h3 class="text-2xl font-bold text-blue-400">Article Assistant</h3>
+                    <span class="text-gray-400 mt-2 md:mt-0">September 2024 – March 2025</span>
+                </div>
+                <h4 class="text-xl font-semibold mb-4">NMAH & Co. Chartered Accountants | Mumbai</h4>
+                <ul class="space-y-4 text-gray-300">
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Conducted Internal Audit of Revenue Processes for a manufacturing company (turnover > ₹500 Cr).</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Ensured compliance with Indian Accounting Standards (Ind AS) across financial processes.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualification Section -->
+    <section id="qualification" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4">Qualification</h2>
+            <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+        </div>
+        
+        <div data-aos="fade-up" class="bg-gray-900 rounded-xl p-8 shadow-lg overflow-x-auto">
+            <table class="min-w-full divide-y divide-gray-700">
+                <thead class="bg-gray-800">
+                    <tr>
+                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Level</th>
+                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Year</th>
+                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Institution</th>
+                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Result</th>
+                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-300 uppercase tracking-wider">Remarks</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-gray-900 divide-y divide-gray-700">
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-white">CA Intermediate (G1 & G2)</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">May 2024</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">ICAI</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">62%</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">Exemption in 4 Subjects</td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-white">CA Foundation</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">Dec 2022</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">ICAI</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">56.25%</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">Exemption in 2 Subjects</td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-white">Class XII - HSC</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">2022</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">MP Board</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">83%</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">92 Marks in Economics</td>
+                    </tr>
+                    <tr>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-white">Class X - SSC</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">2020</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">CBSE</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">70%</td>
+                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">Passed with Distinction</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4">Skills & Proficiencies</h2>
+            <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Technical Skills -->
+            <div data-aos="fade-right" class="bg-gray-900 rounded-xl p-8 shadow-lg card-hover">
+                <h3 class="text-2xl font-bold text-blue-400 mb-6 flex items-center">
+                    <i data-feather="code" class="mr-3"></i> Technical & IT Skills
+                </h3>
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-2">MS Office Suite</h4>
+                        <p class="text-gray-300">Advanced Excel (pivot tables, formulas, macros), PowerPoint (reports), Word</p>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-2">Analytics & Visualization</h4>
+                        <p class="text-gray-300">Power BI (DAX, dashboards)</p>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-2">Finance & Modelling</h4>
+                        <p class="text-gray-300">Dynamic financial statements, DCF valuation, scenario & sensitivity analysis</p>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-2">ERP Systems</h4>
+                        <p class="text-gray-300">SAP (process flows & data extraction for analysis)</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Key Proficiencies -->
+            <div data-aos="fade-left" class="bg-gray-900 rounded-xl p-8 shadow-lg card-hover">
+                <h3 class="text-2xl font-bold text-blue-400 mb-6 flex items-center">
+                    <i data-feather="award" class="mr-3"></i> Key Proficiencies
+                </h3>
+                <ul class="space-y-4 text-gray-300">
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Strong analytical & problem-solving skills, focused on practical solutions</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Excellent communication & interpersonal skills; effective team player</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>High attention to detail & accuracy</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="check" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Strategic thinker committed to innovation & efficiency</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Certifications -->
+            <div data-aos="fade-right" class="bg-gray-900 rounded-xl p-8 shadow-lg card-hover">
+                <h3 class="text-2xl font-bold text-blue-400 mb-6 flex items-center">
+                    <i data-feather="file-text" class="mr-3"></i> Certifications
+                </h3>
+                <ul class="space-y-4 text-gray-300">
+                    <li class="flex items-start">
+                        <i data-feather="chevron-right" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Standard Chartered – Credit Analysis (July 2025)</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="chevron-right" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>JPMorgan Chase & Co. – Internal Audit Analysis (October 2024)</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="chevron-right" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>JPMorgan Chase & Co. – Excel Skills Simulation (August 2024)</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Personal Details -->
+            <div data-aos="fade-left" class="bg-gray-900 rounded-xl p-8 shadow-lg card-hover">
+                <h3 class="text-2xl font-bold text-blue-400 mb-6 flex items-center">
+                    <i data-feather="user" class="mr-3"></i> Personal Details
+                </h3>
+                <div class="space-y-4 text-gray-300">
+                    <div class="flex items-start">
+                        <i data-feather="globe" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Languages Known: English, Hindi</span>
+                    </div>
+                    <div class="flex items-start">
+                        <i data-feather="heart" class="text-blue-400 mr-3 mt-1 flex-shrink-0"></i>
+                        <span>Hobbies: Travelling, Reading</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
+            <div class="w-20 h-1 bg-blue-400 mx-auto"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div data-aos="fade-right" class="bg-gray-900 rounded-xl p-8 shadow-lg">
+                <h3 class="text-2xl font-bold text-blue-400 mb-6">Contact Information</h3>
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <i data-feather="mail" class="text-blue-400 mr-4 mt-1 flex-shrink-0"></i>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white">Email</h4>
+                            <a href="mailto:hussainpresswala10@gmail.com" class="text-gray-300 hover:text-blue-400 transition">hussainpresswala10@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i data-feather="phone" class="text-blue-400 mr-4 mt-1 flex-shrink-0"></i>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white">Phone</h4>
+                            <a href="tel:+919340678479" class="text-gray-300 hover:text-blue-400 transition">+91 9340678479</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i data-feather="map-pin" class="text-blue-400 mr-4 mt-1 flex-shrink-0"></i>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white">Address</h4>
+                            <p class="text-gray-300">Mumbai, India</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <i data-feather="linkedin" class="text-blue-400 mr-4 mt-1 flex-shrink-0"></i>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white">LinkedIn</h4>
+                            <a href="https://linkedin.com/in/hussain-alipresswala" target="_blank" class="text-gray-300 hover:text-blue-400 transition">linkedin.com/in/hussain-alipresswala</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div data-aos="fade-left" class="bg-gray-900 rounded-xl p-8 shadow-lg">
+                <h3 class="text-2xl font-bold text-blue-400 mb-6">Send Me a Message</h3>
+                <form class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-300 mb-1">Name</label>
+                        <input type="text" id="name" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white placeholder-gray-500">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-300 mb-1">Email</label>
+                        <input type="email" id="email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white placeholder-gray-500">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-300 mb-1">Message</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-white placeholder-gray-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-medium transition duration-300 transform hover:scale-105">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col items-center justify-center">
+                <div class="flex space-x-6 mb-6">
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                        <i data-feather="linkedin"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                        <i data-feather="twitter"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                        <i data-feather="github"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition">
+                        <i data-feather="mail"></i>
+                    </a>
+                </div>
+                <p class="text-gray-400 text-center">
+                    &copy; 2024 Hussain Presswala. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            once: true,
+            duration: 800,
+        });
+        
+        feather.replace();
+        
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+        
+        // Smooth scrolling for all links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
